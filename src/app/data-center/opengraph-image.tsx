@@ -22,31 +22,18 @@ export default async function OpenGraphImage() {
           height: "100%",
           display: "flex",
           flexDirection: "column",
-          justifyContent: "space-between",
+          justifyContent: "center",
+          gap: 56,
           padding: "64px 72px",
           background: "linear-gradient(120deg, #9F0010 0%, #E30613 55%, #FF3A3A 100%)",
           color: "#FFFFFF",
           fontFamily: "Archivo",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-          <div style={{ width: 18, height: 18, background: "#F5C518" }} />
-          <div
-            style={{
-              fontSize: 28,
-              fontWeight: 700,
-              letterSpacing: 5,
-              textTransform: "uppercase",
-              color: "#F5C518",
-            }}
-          >
-            {dataCenter.kicker}
-          </div>
-        </div>
         <div
           style={{
             display: "flex",
-            fontSize: 86,
+            fontSize: 96,
             fontWeight: 900,
             lineHeight: 0.98,
             letterSpacing: -3,
@@ -65,8 +52,8 @@ export default async function OpenGraphImage() {
               fontWeight: 900,
               letterSpacing: 2,
               textTransform: "uppercase",
-              padding: "18px 30px",
-              boxShadow: "inset 0 -6px 0 #F5C518",
+              padding: "18px 36px",
+              borderRadius: 999,
             }}
           >
             Assine a manifestação

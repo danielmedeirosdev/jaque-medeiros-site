@@ -7,9 +7,7 @@ import { site } from "@/content/site";
  */
 export const dataCenter = {
   path: "/data-center",
-  kicker: "Manifestação pública",
   title: "Campinas não quer Data Center sem estudos de impacto!",
-  shortTitle: "Data Center sem estudos de impacto, não!",
   summary:
     "Uma manifestação de cidadãos e cidadãs que pedem transparência, estudos técnicos completos e avaliação dos impactos ambientais e sociais do Data Center previsto para Barão Geraldo, em Campinas.",
   recipients: [
@@ -21,13 +19,8 @@ export const dataCenter = {
     "Cidadãos e cidadãs de Campinas manifestam preocupação com a implantação do empreendimento de Data Center previsto para Barão Geraldo.",
     "Um empreendimento dessa dimensão exige estudos técnicos completos, transparência e avaliação dos possíveis impactos ambientais e sociais.",
   ],
-  concerns: [
-    "Consumo de água",
-    "Consumo de energia",
-    "Biodiversidade",
-    "Recursos naturais",
-    "Infraestrutura urbana",
-  ],
+  concerns:
+    "A preocupação é especialmente com o consumo de água e energia, a biodiversidade, os recursos naturais e a infraestrutura urbana.",
   right:
     "A população tem o direito de conhecer os impactos desse projeto e participar das decisões que afetam o território onde vive.",
   demands: [

@@ -39,14 +39,15 @@ function SignButton({ className }: { className: string }) {
 }
 
 export default function DataCenterPage() {
+  const [prefeitura, camara, mp] = dataCenter.recipients;
+
   return (
     <article className="campaign-page">
       <header className="campaign-hero">
-        <p className="kicker kicker-on-dark">{dataCenter.kicker}</p>
         <h1 className="campaign-title">{dataCenter.title}</h1>
         <p className="campaign-lead">{dataCenter.summary}</p>
-        <div className="hero-actions">
-          <SignButton className="btn btn-light campaign-sign" />
+        <div className="campaign-hero-actions">
+          <SignButton className="btn btn-light" />
           <a href="#compartilhe" className="btn btn-ghost-light">
             Compartilhar
           </a>
@@ -54,35 +55,20 @@ export default function DataCenterPage() {
       </header>
 
       <div className="campaign-body">
-        <section className="campaign-block" aria-labelledby="campaign-to">
-          <h2 id="campaign-to" className="campaign-heading">
-            A quem se dirige
-          </h2>
-          <ul className="campaign-recipients">
-            {dataCenter.recipients.map((recipient) => (
-              <li key={recipient}>{recipient}</li>
-            ))}
-          </ul>
-        </section>
-
         <section className="campaign-block" aria-labelledby="campaign-why">
           <h2 id="campaign-why" className="campaign-heading">
             Por que assinar
           </h2>
+          <p className="campaign-prose">
+            A manifestação é dirigida à {prefeitura}, à {camara} e ao {mp}.
+          </p>
           {dataCenter.context.map((paragraph) => (
             <p key={paragraph} className="campaign-prose">
               {paragraph}
             </p>
           ))}
-          <p className="campaign-prose">
-            A manifestação pede atenção especial aos impactos sobre:
-          </p>
-          <ul className="campaign-concerns">
-            {dataCenter.concerns.map((concern) => (
-              <li key={concern}>{concern}</li>
-            ))}
-          </ul>
-          <p className="campaign-right">{dataCenter.right}</p>
+          <p className="campaign-prose">{dataCenter.concerns}</p>
+          <blockquote className="campaign-quote">{dataCenter.right}</blockquote>
         </section>
 
         <section className="campaign-block" aria-labelledby="campaign-demands">
@@ -95,18 +81,19 @@ export default function DataCenterPage() {
             ))}
           </ol>
         </section>
+      </div>
 
-        <section className="campaign-sign-band" aria-labelledby="campaign-sign">
-          <h2 id="campaign-sign" className="campaign-heading campaign-heading-light">
-            Some sua voz
-          </h2>
-          <p className="campaign-prose campaign-prose-light">
-            A assinatura é feita pelo formulário oficial da manifestação, no
-            Google Forms.
-          </p>
-          <SignButton className="btn btn-light campaign-sign" />
-        </section>
+      <section className="campaign-sign-band" aria-labelledby="campaign-sign">
+        <h2 id="campaign-sign" className="campaign-sign-title">
+          Some sua voz
+        </h2>
+        <p className="campaign-sign-text">
+          A assinatura é feita pelo formulário oficial da manifestação, no Google Forms.
+        </p>
+        <SignButton className="btn btn-light" />
+      </section>
 
+      <div className="campaign-body">
         <section
           id="compartilhe"
           className="campaign-block campaign-share"

@@ -6,7 +6,6 @@ export function DataCenterHighlight() {
     <section className="campaign-highlight" aria-labelledby="campaign-highlight-title">
       <div className="campaign-highlight-inner">
         <div className="campaign-highlight-copy">
-          <p className="kicker kicker-on-dark">{dataCenter.kicker}</p>
           <h2 id="campaign-highlight-title" className="campaign-highlight-title">
             {dataCenter.title}
           </h2>

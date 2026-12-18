@@ -98,7 +98,9 @@ export const photos = {
   },
 } as const;
 
-export const heroPhoto = photos.fechadoComJaque.src;
+/** Arte da capa estendida para telas deitadas (computador), sem faixas laterais. */
+export const heroPhoto = "/photos/campanha/fechado-com-jaque-wide.webp";
+/** Arte da capa alongada para telas em pé (celular). */
 export const heroPhotoMobile = "/photos/campanha/fechado-com-jaque-mobile.webp";
 export const introPhoto = photos.retratoCampinas.src;
 
