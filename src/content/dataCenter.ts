@@ -30,8 +30,15 @@ export const dataCenter = {
   ],
   right:
     "A população tem o direito de conhecer os impactos desse projeto e participar das decisões que afetam o território onde vive.",
+  demands: [
+    "Que não haja avanço na implantação do empreendimento sem a conclusão, divulgação e análise dos estudos de impacto necessários.",
+    "A ampla divulgação dos estudos ambientais e do Estudo de Impacto de Vizinhança, incluindo pareceres técnicos e condicionantes.",
+    "A realização de audiência pública, garantindo a participação dos moradores e da sociedade civil.",
+    "Transparência sobre o consumo previsto de água e energia e seus impactos sobre os recursos naturais.",
+    "Avaliação dos impactos sobre a biodiversidade, o solo, os recursos hídricos e as comunidades do entorno.",
+  ],
   formUrl:
-    "https://docs.google.com/forms/d/e/1FAIpQLSd80_FxAg1QyyMJw-YLNw7pmoGkPQXuftAOTlbru-DTquzIPwFQ/viewform?usp=publish-editor",
+    "https://docs.google.com/forms/d/e/1FAIpQLSd80_FxAg1QyyMJwYLNw7pmoGkPQXuftAOTlbruDTquzIPwFQ/viewform?usp=publish-editor",
   signLabel: "Assinar a manifestação",
   pageUrl: `${site.domain}/data-center`,
   shareText:

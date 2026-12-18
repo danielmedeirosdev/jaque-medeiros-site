@@ -85,6 +85,17 @@ export default function DataCenterPage() {
           <p className="campaign-right">{dataCenter.right}</p>
         </section>
 
+        <section className="campaign-block" aria-labelledby="campaign-demands">
+          <h2 id="campaign-demands" className="campaign-heading">
+            O que a manifestação reivindica
+          </h2>
+          <ol className="campaign-demands">
+            {dataCenter.demands.map((demand) => (
+              <li key={demand}>{demand}</li>
+            ))}
+          </ol>
+        </section>
+
         <section className="campaign-sign-band" aria-labelledby="campaign-sign">
           <h2 id="campaign-sign" className="campaign-heading campaign-heading-light">
             Some sua voz
