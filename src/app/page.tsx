@@ -1,4 +1,5 @@
 import { AboutPreview } from "@/components/AboutPreview";
+import { DataCenterHighlight } from "@/components/DataCenterHighlight";
 import { HeroCampaign } from "@/components/HeroCampaign";
 import { HomeCta } from "@/components/HomeCta";
 import { PrioritiesSection } from "@/components/PrioritiesSection";
@@ -9,6 +10,7 @@ export default function HomePage() {
   return (
     <>
       <HeroCampaign imageSrc={heroPhoto} imageAlt={photos.fechadoComJaque.alt} />
+      <DataCenterHighlight />
       <VoteThanksSection />
       <AboutPreview imageSrc={introPhoto} imageAlt={photos.retratoBracos.alt} />
       <PrioritiesSection />

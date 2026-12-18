@@ -6,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     { path: "", priority: 1 },
     { path: "/trajetoria", priority: 0.9 },
+    { path: "/data-center", priority: 0.9 },
     { path: "/manifesto", priority: 0.8 },
     { path: "/atuacao", priority: 0.8 },
     { path: "/projetos", priority: 0.7 },
