@@ -4,12 +4,16 @@ import { HeroCampaign } from "@/components/HeroCampaign";
 import { HomeCta } from "@/components/HomeCta";
 import { PrioritiesSection } from "@/components/PrioritiesSection";
 import { VoteThanksSection } from "@/components/VoteThanksSection";
-import { heroPhoto, introPhoto, photos } from "@/lib/photos";
+import { heroPhoto, heroPhotoMobile, introPhoto, photos } from "@/lib/photos";
 
 export default function HomePage() {
   return (
     <>
-      <HeroCampaign imageSrc={heroPhoto} imageAlt={photos.fechadoComJaque.alt} />
+      <HeroCampaign
+        imageSrc={heroPhoto}
+        mobileImageSrc={heroPhotoMobile}
+        imageAlt={photos.fechadoComJaque.alt}
+      />
       <DataCenterHighlight />
       <VoteThanksSection />
       <AboutPreview imageSrc={introPhoto} imageAlt={photos.retratoBracos.alt} />

@@ -25,7 +25,8 @@ export function SiteHeader() {
   }, [open]);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
+    const onScroll = () =>
+      setScrolled((was) => (was ? window.scrollY > 8 : window.scrollY > 48));
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);

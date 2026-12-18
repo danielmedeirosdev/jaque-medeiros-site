@@ -99,6 +99,7 @@ export const photos = {
 } as const;
 
 export const heroPhoto = photos.fechadoComJaque.src;
+export const heroPhotoMobile = "/photos/campanha/fechado-com-jaque-mobile.webp";
 export const introPhoto = photos.retratoCampinas.src;
 
 export const galleryPhotos: PhotoRecord[] = [

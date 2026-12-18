@@ -2228,3 +2228,97 @@ figure {
   font-weight: 900;
   box-shadow: inset 0 -2px 0 var(--yellow);
 }
+
+/* Cabeçalho compacto, que encolhe ao rolar */
+:root {
+  --header-h: 5.25rem;
+}
+
+.header-inner {
+  padding-block: 0.7rem;
+  transition: min-height 0.3s var(--ease), padding 0.3s var(--ease);
+}
+
+.brand-logo-header.brand-wordmark .brand-wordmark-primary {
+  font-size: 2.15rem;
+  transition: font-size 0.3s var(--ease);
+}
+
+.brand-logo-header.brand-wordmark .brand-wordmark-secondary {
+  margin-top: 0.3rem;
+  font-size: 0.6rem;
+  transition: font-size 0.3s var(--ease), margin 0.3s var(--ease);
+}
+
+.menu-toggle {
+  width: 2.75rem;
+  height: 2.75rem;
+  transition: width 0.3s var(--ease), height 0.3s var(--ease);
+}
+
+.site-header.is-scrolled .header-inner {
+  min-height: 3.9rem;
+  padding-block: 0.45rem;
+}
+
+.site-header.is-scrolled .brand-logo-header.brand-wordmark .brand-wordmark-primary {
+  font-size: 1.7rem;
+}
+
+.site-header.is-scrolled .brand-logo-header.brand-wordmark .brand-wordmark-secondary {
+  margin-top: 0.22rem;
+  font-size: 0.5rem;
+}
+
+.site-header.is-scrolled .menu-toggle {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+/* Capa no celular: arte vertical própria, ocupando a tela */
+@media (max-width: 899px) {
+  .hero-poster-image {
+    max-width: none;
+    object-fit: cover;
+    object-position: center top;
+  }
+}
+
+/* Contato: valores longos (e-mail) quebram em vez de estourar a tela */
+.channel-list li > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 559px) {
+  .channel-list li {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+}
+
+@media (min-width: 900px) {
+  :root {
+    --header-h: 7rem;
+  }
+
+  .brand-logo-header.brand-wordmark .brand-wordmark-primary {
+    font-size: 2.85rem;
+  }
+
+  .brand-logo-header.brand-wordmark .brand-wordmark-secondary {
+    font-size: 0.72rem;
+  }
+
+  .site-header.is-scrolled .header-inner {
+    min-height: 4.75rem;
+  }
+
+  .site-header.is-scrolled .brand-logo-header.brand-wordmark .brand-wordmark-primary {
+    font-size: 2.1rem;
+  }
+
+  .site-header.is-scrolled .brand-logo-header.brand-wordmark .brand-wordmark-secondary {
+    font-size: 0.56rem;
+  }
+}
